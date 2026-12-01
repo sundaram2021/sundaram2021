@@ -9,7 +9,7 @@
 
 ### 🚀 Projects
 
-- **Zee** — Desktop IDE (Tauri 2) orchestrating local coding harnesses (OpenCode + Antigravity) with per-agent git worktrees, MCP routing, checkpoints, and commit-and-PR landing. [GitHub](https://github.com/sundaram2021/orchestrator)
+- **Chess-GPT** — Open AI powered Chess App. Sign in ChatGPT and play chess against Open AI models . No user's data is saved.. [GitHub](https://github.com/sundaram2021/chess-gpt)
 - **Solar** — Autonomous multi-agent software factory that turns GitHub issues into reviewed, tested PRs using isolated sandboxes and Armoriq intent guardrails. [GitHub](https://github.com/sundaram2021/solar) • [Demo](https://github.com/user-attachments/assets/d462ad6e-9085-4084-bcc5-c77cd187ee62) • [Live](https://solar-wheat-five.vercel.app)
 - **Orbit** — Self-improving software factory for GitHub: classifies issues, then spawns sandboxed implementation/review/test agents with shared memory and eval gates. [GitHub](https://github.com/sundaram2021/orbit) • [Demo](https://github.com/user-attachments/assets/b36434e8-c3f3-4e15-bba1-0e44eeab4639) • [Live](https://orbit-alpha-lemon.vercel.app)
 - **PaperLint** — AI-powered anomaly and plagiarism detector for research papers; indexes uploads into a FalkorDB graph and returns an evidence-backed, chat-able review. [GitHub](https://github.com/sundaram2021/paperlint) • [Demo](https://www.loom.com/share/3b02e824f3db4e03abfb688114131c1d) • [Live](https://paperlint.vercel.app)
