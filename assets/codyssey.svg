@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="156" viewBox="0 0 500 156" role="img">
+<title>Codyssey — Turn a code question into a narrated video.</title>
+<defs><radialGradient id="sky" cx="12%" cy="50%" r="53%">
+  <stop stop-color="#292456"/><stop offset="1" stop-color="#0c102a"/>
+</radialGradient>
+<path id="plus" d="M-1-5H1V-1H5V1H1V5H-1V1H-5V-1H-1Z"/>
+</defs>
+<rect x="1" y="1" width="498" height="154" rx="17" fill="url(#sky)" stroke="#303655" stroke-width="2"/>
+<g transform="translate(18 18)">
+  <use href="#plus" x="12" y="27" fill="#c3a3ff"/><use href="#plus" x="110" y="63" fill="#c3a3ff"/>
+  <path fill="#c3a3ff" opacity=".5" d="M28 10h3v3h-3zm73 8h3v3h-3zM7 76h3v3H7zm96 27h3v3h-3z"/>
+  <g transform="scale(2.47)"><g shape-rendering="crispEdges">
+<path fill="#120e31" d="M5 22h38v19h-2v2H7v-2H5Z"/>
+<path fill="#8b65e8" d="M6 21h36v20H6Z"/>
+<path fill="#583997" d="M7 25h34v14H7Z"/>
+<path fill="#27214f" d="M9 25h30v13H9Z"/>
+<path fill="#c4aaff" d="M6 19h36v6H6z"/>
+<path fill="#4e388d" d="M6 19h6l-4 6H6zm12 0h6l-4 6h-6zm12 0h6l-4 6h-6zm10 0h2v6h-6z"/>
+<path fill="#fff3e2" d="M21 26h2v1h2v1h2v1h2v1h2v2h-2v1h-2v1h-2v1h-2v1h-2Z"/>
+<path fill="#d9cbff" d="M6 41h35v1H6zM8 21h2v2H8z"/>
+<g transform="rotate(-21 6 18)">
+<path fill="#532f89" d="M6 12h36v7H6Z"/>
+<path fill="#dec9ff" d="M6 12h36v6H6Z"/>
+<path fill="#7053bf" d="M6 12h2l4 6H6zm8 0h6l4 6h-6zm12 0h6l4 6h-6zm12 0h4v6z"/>
+<path fill="#fff6fe" d="M6 12h36v1H6Z"/>
+</g>
+<path fill="#ede1ff" d="M7 17h3v3H7z"/>
+</g></g>
+</g>
+<path transform="translate(462 20)" d="M0 0h17v17h-3V6L1 19l-3-3L11 3H0Z" fill="#c3a3ff"/>
+<g text-anchor="start" font-family="ui-sans-serif, system-ui, Arial, sans-serif">
+<text x="154" y="56" font-size="29" font-weight="700" fill="#fff4db">Codyssey</text>
+<text x="154" y="93" fill="#c6d3eb" font-size="22">Turn a code question<tspan x="154" dy="28">into a narrated video.</tspan></text>
+</g></svg>

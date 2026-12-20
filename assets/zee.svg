@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="156" viewBox="0 0 500 156" role="img">
+<title>Zee — Switch coding agents in one Rust IDE.</title>
+<defs><radialGradient id="sky" cx="12%" cy="50%" r="53%">
+  <stop stop-color="#112f4f"/><stop offset="1" stop-color="#0c102a"/>
+</radialGradient>
+<path id="plus" d="M-1-5H1V-1H5V1H1V5H-1V1H-5V-1H-1Z"/>
+</defs>
+<rect x="1" y="1" width="498" height="154" rx="17" fill="url(#sky)" stroke="#303655" stroke-width="2"/>
+<g transform="translate(18 18)">
+  <use href="#plus" x="12" y="27" fill="#85d7ff"/><use href="#plus" x="110" y="63" fill="#85d7ff"/>
+  <path fill="#85d7ff" opacity=".5" d="M28 10h3v3h-3zm73 8h3v3h-3zM7 76h3v3H7zm96 27h3v3h-3z"/>
+  <g transform="scale(2.47)"><g shape-rendering="crispEdges">
+<path fill="#11162c" d="M4 10h39v27H4zM13 42h22v2H13Z"/>
+<path fill="#447daa" d="M18 35h12v7H18zm-5 6h22v2H13Z"/>
+<path fill="#91dbf5" d="M13 40h22v2H13ZM5 10h38v25H5Z"/>
+<path fill="#4980b0" d="M5 30h38v6H5z"/>
+<path fill="#a7ecff" d="M5 30h38v4H5Z"/>
+<path fill="#151f42" d="M7 12h34v18H7Z"/>
+<path fill="#67f3cb" d="M10 16h2v2h2v2h2v2h-2v2h-2v2h-2v-2h2v-2h2v-2h-2v-2h-2zm6 8h7v2h-7z"/>
+<path fill="#69b2ef" d="M24 4h20v14h-9l-6 5v-5h-5z"/>
+<path fill="#c1eeff" d="M23 3h20v14H32l-5 4v-4h-4z"/>
+<path fill="#252858" d="M27 8h12v2H27zm0 4h8v2h-8zM37 31h2v2h-2z"/>
+</g></g>
+</g>
+<path transform="translate(462 20)" d="M0 0h17v17h-3V6L1 19l-3-3L11 3H0Z" fill="#85d7ff"/>
+<g text-anchor="start" font-family="ui-sans-serif, system-ui, Arial, sans-serif">
+<text x="154" y="56" font-size="29" font-weight="700" fill="#fff4db">Zee</text>
+<text x="154" y="93" fill="#c6d3eb" font-size="22">Switch coding agents<tspan x="154" dy="28">in one Rust IDE.</tspan></text>
+</g></svg>

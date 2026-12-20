@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="156" viewBox="0 0 500 156" role="img">
+<title>JSQuest — Learn JavaScript through puzzles.</title>
+<defs><radialGradient id="sky" cx="12%" cy="50%" r="53%">
+  <stop stop-color="#39243c"/><stop offset="1" stop-color="#0c102a"/>
+</radialGradient>
+<path id="plus" d="M-1-5H1V-1H5V1H1V5H-1V1H-5V-1H-1Z"/>
+</defs>
+<rect x="1" y="1" width="498" height="154" rx="17" fill="url(#sky)" stroke="#303655" stroke-width="2"/>
+<g transform="translate(18 18)">
+  <use href="#plus" x="12" y="27" fill="#ffca55"/><use href="#plus" x="110" y="63" fill="#ffca55"/>
+  <path fill="#ffca55" opacity=".5" d="M28 10h3v3h-3zm73 8h3v3h-3zM7 76h3v3H7zm96 27h3v3h-3z"/>
+  <g transform="scale(2.47)">
+<g shape-rendering="crispEdges">
+<path fill="#170e23" d="M5 24h3v-3h3v-2h25v2h3v3h3v15H5z"/>
+<path fill="#db652b" d="M7 24h3v-3h27v3h3v13H7z"/>
+<path fill="#78302b" d="M10 25h27v11H10z"/>
+<path fill="#fdc446" d="M8 23h31v2H8zm0 2h2v8H8zm29 0h2v8h-2z"/>
+<path fill="#2b1726" d="M6 31h36v10h-2v3H8v-3H6z"/>
+<path fill="#a54222" d="M8 34h32v7H8z"/>
+<path fill="#ffb538" d="M8 32h32v2H8zm3 2h3v8h-3zm23 0h3v8h-3zM8 41h32v2H8z"/>
+<path fill="#ffe778" d="M7 31h34v2H7zm14 2h6v5h-6z"/>
+<path fill="#713026" d="M23 34h2v3h-2zM14 37h5v1h-5zm15 0h5v1h-5z"/>
+<path fill="#fff9bd" d="M9 29h4v2H9zm6-2h3v3h-3zm15 0h4v3h-4zm7 2h2v2h-2z"/>
+<path fill="#ee8b24" d="M15 6h18v19H15z"/>
+<path fill="#ffdd4f" d="M15 5h18v18H15z"/>
+<path fill="#fff4a4" d="M15 5h18v1H16v17h-1z"/>
+<path fill="#2a1734" d="M21 11h2v9h-1v1h-4v-1h-1v-3h2v2h2zm5 0h4v1h1v2h-2v-1h-2v2h3v1h1v4h-1v1h-4v-1h-1v-2h2v1h2v-2h-3v-1h-1v-4h1z"/>
+</g></g>
+</g>
+<path transform="translate(462 20)" d="M0 0h17v17h-3V6L1 19l-3-3L11 3H0Z" fill="#ffca55"/>
+<g text-anchor="start" font-family="ui-sans-serif, system-ui, Arial, sans-serif">
+<text x="154" y="56" font-size="29" font-weight="700" fill="#fff4db">JSQuest</text>
+<text x="154" y="93" fill="#c6d3eb" font-size="22">Learn JavaScript<tspan x="154" dy="28">through puzzles.</tspan></text>
+</g></svg>
