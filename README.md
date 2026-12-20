@@ -43,14 +43,6 @@ I write dev tools in JavaScript, TypeScript, Go and Rust. I’m obsessed with bu
   <a href="https://jsquest.xyz/"><img align="middle" width="26" height="26" alt="" src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/game-quest.svg">  <strong>JSQuest</strong></a> — Solve JavaScript puzzles to unlock the next world.
 </p>
 
-<details>
-<summary>Earlier games and experiments · source code</summary>
-
-- **Browser** · [Snake](https://github.com/sundaram2021/practice/tree/main/snake-game) · [Color Guess](https://github.com/sundaram2021/color-guess) · [Canvas Shooter](https://github.com/sundaram2021/shoot-game-basic) · [Dice](https://github.com/sundaram2021/dice)
-- **Desktop and terminal** · [Pong](https://github.com/sundaram2021/Pong) · [Timed Quiz](https://github.com/sundaram2021/go-projects/tree/main/quiz-cli)
-- **Game API** · [Fruit Slot](https://github.com/sundaram2021/fruit-slot-api)
-
-</details>
 
 ### Projects
 
