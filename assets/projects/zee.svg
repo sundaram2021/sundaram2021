@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26">
+  <title>Zee terminal</title>
+  <rect width="26" height="26" rx="5" fill="#103238"/>
+  <g shape-rendering="crispEdges">
+    <path fill="#42ebc7" d="M3 3H23v1h1V22h-1v1H3v-1h-1V4h1z"/>
+    <path fill="#a3ffe6" d="M4 3h18v1H4z"/>
+    <path fill="#0a2130" d="M4 8h18v13H4z"/>
+    <path fill="#ff5371" d="M5 5h2v2H5z"/>
+    <path fill="#ffdc5e" d="M9 5h2v2H9z"/>
+    <path fill="#197c76" d="M13 5h2v2H13z"/>
+    <path fill="#fff6d7" d="M7 10H16V12H15V13H14V14H13V15H12V16H11V17H15V19H6V17H7V16H8V15H9V14H10V13H11V12H7ZM17 17h3v2H17z"/>
+  </g>
+</svg>

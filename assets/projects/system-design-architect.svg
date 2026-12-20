@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26">
+  <title>System Design Architect service diagram</title>
+  <rect width="26" height="26" rx="5" fill="#192b53"/>
+  <g shape-rendering="crispEdges">
+    <path fill="#e6f2ff" d="M12 9H14V12H20V18H18V14H8V18H6V12H12Z"/>
+    <path fill="#7af5ff" d="M9 3H17v1h1V9h-1v1H9v-1h-1V4h1z"/>
+    <path fill="#d9fffc" d="M9 3h8v1H9z"/>
+    <path fill="#2aa5ff" d="M4 16H10v1h1V22h-1v1H4v-1h-1V17h1zM16 16H22v1h1V22h-1v1H16v-1h-1V17h1z"/>
+    <path fill="#78dafe" d="M4 16h6v1H4zM16 16h6v1H16z"/>
+    <path fill="#166dd2" d="M4 22h6v1H4zM16 22h6v1H16z"/>
+  </g>
+</svg>

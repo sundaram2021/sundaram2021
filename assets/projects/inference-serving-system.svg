@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26">
+  <title>Inference Server AI accelerator</title>
+  <rect width="26" height="26" rx="5" fill="#2b1d49"/>
+  <g shape-rendering="crispEdges">
+    <path fill="#d9cdfd" d="M2 8h4v2H2zM2 12h4v2H2zM2 16h4v2H2zM20 8h4v2H20zM20 12h4v2H20zM20 16h4v2H20zM8 2h2v4H8zM8 20h2v4H8zM12 2h2v4H12zM12 20h2v4H12zM16 2h2v4H16zM16 20h2v4H16z"/>
+    <path fill="#b84bff" d="M6 5H20v1h1V20h-1v1H6v-1h-1V6h1z"/>
+    <path fill="#781ac8" d="M8 7H18v1h1V18h-1v1H8v-1h-1V8h1z"/>
+    <path fill="#ffe04b" d="M12 8H14V10H15V11H16V12H18V14H16V15H15V16H14V18H12V16H11V15H10V14H8V12H10V11H11V10H12Z"/>
+    <path fill="#fffaac" d="M12 12h2v2H12z"/>
+  </g>
+</svg>

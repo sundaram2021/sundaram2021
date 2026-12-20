@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26">
+  <title>n8n for GitHub workflow</title>
+  <rect width="26" height="26" rx="5" fill="#3f1d40"/>
+  <g shape-rendering="crispEdges">
+    <path fill="#ff62a8" d="M8 12H11V5H18V7H13V19H18V21H11V14H8ZM4 9H8v2h2V15h-2v2H4v-2h-2V11h2zM18 2H22v2h2V8h-2v2H18v-2h-2V4h2zM18 16H22v2h2V22h-2v2H18v-2h-2V18h2z"/>
+    <path fill="#3f1d40" d="M5 11H7v1h1V14h-1v1H5v-1h-1V12h1zM19 4H21v1h1V7h-1v1H19v-1h-1V5h1zM19 18H21v1h1V21h-1v1H19v-1h-1V19h1z"/>
+    <path fill="#ffa6d5" d="M4 9h4v1H4zM18 2h4v1H18zM18 16h4v1H18z"/>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26">
+  <title>AI Interviewer voice input</title>
+  <rect width="26" height="26" rx="5" fill="#2f1e4c"/>
+  <g shape-rendering="crispEdges">
+    <path fill="#cdaaff" d="M2 11h2v4H2zM5 8h2v10H5zM22 11h2v4H22zM19 8h2v10H19z"/>
+    <path fill="#ca60ff" d="M11 3H15V4H17V16H15V18H14V21H18V23H8V21H12V18H11V16H9V4H11Z"/>
+    <path fill="#efafff" d="M11 3h4v1H11zM9 5h1v10H9z"/>
+    <path fill="#7939d2" d="M9 7h2v2H9zM9 11h2v2H9zM15 7h2v2H15zM15 11h2v2H15z"/>
+  </g>
+</svg>

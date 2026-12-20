@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26">
+  <title>Go Projects gopher</title>
+  <rect width="26" height="26" rx="5" fill="#10384a"/>
+  <g shape-rendering="crispEdges">
+    <path fill="#27d3f7" d="M4 3H8v1h1V8h-1v1H4v-1h-1V4h1zM18 3H22v1h1V8h-1v1H18v-1h-1V4h1zM6 7H9V6H17V7H20V9H22V12H23V19H21V21H18V23H8V21H5V19H3V12H4V9H6Z"/>
+    <path fill="#077faa" d="M5 5h2v2H5zM19 5h2v2H19zM8 22h10v1H8z"/>
+    <path fill="#ffffff" d="M6 8H11v1h1V14h-1v1H6v-1h-1V9h1zM10 17h2v3H10zM15 8H20v1h1V14h-1v1H15v-1h-1V9h1zM14 17h2v3H14z"/>
+    <path fill="#111b32" d="M8 10h2v3H8zM16 10h2v3H16zM12 17h2v3H12z"/>
+    <path fill="#ffd392" d="M10 15H16v1h1V17h-1v1H10v-1h-1V16h1z"/>
+    <path fill="#151827" d="M11 14h4v2H11z"/>
+  </g>
+</svg>

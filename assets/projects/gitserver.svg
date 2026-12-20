@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26">
+  <title>GitServer repository host</title>
+  <rect width="26" height="26" rx="5" fill="#1c2b4a"/>
+  <g shape-rendering="crispEdges">
+    <path fill="#819abd" d="M5 16H21v1h1V18h-1v1H5v-1h-1V17h1zM5 20H21v1h1V22h-1v1H5v-1h-1V21h1z"/>
+    <path fill="#daefff" d="M16 17h2v1H16zM19 17h1v1H19zM16 21h2v1H16zM19 21h1v1H19z"/>
+    <path fill="#ff663f" d="M12 2H14V3H15V4H16V5H17V6H18V7H19V8H20V10H19V11H18V12H17V13H16V14H15V15H14V16H12V15H11V14H10V13H9V12H8V11H7V10H6V8H7V7H8V6H9V5H10V4H11V3H12Z"/>
+    <path fill="#192435" d="M11 5h3v3H11zM11 10h3v3H11zM15 8h2v2H15zM12 7h1v4H12zM14 7h1v1H14zM10 4h1v1H10zM11 5h1v1H11z"/>
+  </g>
+</svg>

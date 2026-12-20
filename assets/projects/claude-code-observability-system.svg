@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26">
+  <title>Claude Code Observability tool trace</title>
+  <rect width="26" height="26" rx="5" fill="#3b1c32"/>
+  <g shape-rendering="crispEdges">
+    <path fill="#ff704c" d="M8 7H18v1h1V14h-1v1H8v-1h-1V8h1zM3 3h2v4H3zM7 3h2v4H7zM4 5H8v1h1V7h-1v1H4v-1h-1V6h1zM5 7h2v3H5zM6 9h2v2H6zM2 12h6v2H2zM2 13h2v4H2zM5 14h2v3H5zM21 3h2v4H21zM17 3h2v4H17zM18 5H22v1h1V7h-1v1H18v-1h-1V6h1zM19 7h2v3H19zM18 9h2v2H18zM18 12h6v2H18zM22 13h2v4H22zM19 14h2v3H19z"/>
+    <path fill="#ff9a6e" d="M3 3h2v1H3zM7 3h2v1H7zM21 3h2v1H21zM17 3h2v1H17zM8 7h10v1H8z"/>
+    <path fill="#29131e" d="M10 10h2v3H10zM14 10h2v3H14z"/>
+    <path fill="#ffdf6b" d="M5 19H10V20H11V18H12V16H14V18H15V20H16V19H21V21H17V23H15V22H14V20H13V19H12V21H11V23H9V21H5Z"/>
+  </g>
+</svg>
