@@ -46,6 +46,12 @@ I write dev tools in JavaScript, TypeScript, Go and Rust. I’m obsessed with bu
 
 ### Projects
 
+- **[Zee](https://github.com/sundaram2021/zee)** — A Rust IDE that lets you switch coding agents mid-chat and gives each chat its own Git worktree.
+- **[System Design Architect](https://github.com/sundaram2021/system-design-architect)** — Uses AI agents to research and validate a system design, then draws an interactive diagram.
+- **[Claude Code Observability](https://github.com/sundaram2021/claude-code-observability-system)** — A Go plugin that traces Claude Code tool calls, token usage and costs locally.
+- **[Go Projects](https://github.com/sundaram2021/go-projects)** — A collection of Go examples, from a CLI quiz to a chat app and a bookstore API.
+- **[AI Interviewer](https://github.com/sundaram2021/ai-interviewer)** — Runs a voice interview tailored to your target role and GitHub projects.
+- **[ChessGPT](https://github.com/sundaram2021/chess-gpt)** — Play chess against a model from your ChatGPT account and resume the match in your browser.
 - **[Codyssey](https://github.com/sundaram2021/Codyssey)** — Turns questions about a codebase into narrated videos linked to the exact source lines.
 - **[Distributed Cache](https://github.com/sundaram2021/distributed-cache)** — A Go cache with Redis-compatible commands, Raft replication and automatic failover.
 - **[Fusion](https://github.com/sundaram2021/fusion)** — A Go CLI that previews, applies and verifies database schema changes from YAML.
