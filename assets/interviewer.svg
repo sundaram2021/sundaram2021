@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="156" viewBox="0 0 500 156" role="img">
+<title>AI Interviewer — Practice a voice interview about your GitHub work.</title>
+<defs><radialGradient id="sky" cx="12%" cy="50%" r="53%">
+  <stop stop-color="#0d3b40"/><stop offset="1" stop-color="#0c102a"/>
+</radialGradient>
+<path id="plus" d="M-1-5H1V-1H5V1H1V5H-1V1H-5V-1H-1Z"/>
+</defs>
+<rect x="1" y="1" width="498" height="154" rx="17" fill="url(#sky)" stroke="#303655" stroke-width="2"/>
+<g transform="translate(18 18)">
+  <use href="#plus" x="12" y="27" fill="#73edbd"/><use href="#plus" x="110" y="63" fill="#73edbd"/>
+  <path fill="#73edbd" opacity=".5" d="M28 10h3v3h-3zm73 8h3v3h-3zM7 76h3v3H7zm96 27h3v3h-3z"/>
+  <g transform="scale(2.47)"><g shape-rendering="crispEdges">
+<path fill="#276f63" d="M20 4h8v2h3v3h2v15h-2v4h-3v2h-8v-2h-3v-4h-2V9h2V6h3z"/>
+<path fill="#64ecc1" d="M20 3h8v2h3v3h1v15h-2v3h-3v2h-7v-2h-3v-3h-1V8h2V5h2z"/>
+<path fill="#c3ffe4" d="M20 4h7v2h-6v2h-2v13h-2V8h1V6h2z"/>
+<path fill="#258582" d="M27 19h5v2h-5zm0-4h5v2h-5zm0-4h5v2h-5zm-10 0h5v2h-5zm0 4h5v2h-5zm0 4h5v2h-5z"/>
+<path fill="#7cb1c9" d="M10 19h3v6h2v3h3v2h12v-2h3v-3h2v-6h3v8h-2v3h-3v2h-4v2h-3v6h7v3H15v-3h7v-6h-3v-2h-4v-2h-3v-3h-2z"/>
+<path fill="#e1f8f9" d="M10 19h3v3h-3zm25 0h3v3h-3zm-13 15h2v6h-2zm-7 6h18v1H15z"/>
+<path fill="#57eeba" d="M3 13h2v9H3zm4-3h2v8H7zm32 1h2v7h-2zm4 2h2v10h-2z"/>
+</g></g>
+</g>
+<path transform="translate(462 20)" d="M0 0h17v17h-3V6L1 19l-3-3L11 3H0Z" fill="#73edbd"/>
+<g text-anchor="start" font-family="ui-sans-serif, system-ui, Arial, sans-serif">
+<text x="154" y="56" font-size="29" font-weight="700" fill="#fff4db">AI Interviewer</text>
+<text x="154" y="93" fill="#c6d3eb" font-size="21">Practice a voice interview<tspan x="154" dy="28">about your GitHub work.</tspan></text>
+</g></svg>

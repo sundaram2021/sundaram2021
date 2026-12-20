@@ -129,7 +129,7 @@ function terminal() {
 function robot({today, mood}) {
   const sleepy = mood==='asleep', quiet = mood==='resting', hearts = mood==='hearts';
   const color = hearts ? '#ff8899' : sleepy ? '#b3b6ff' : '#77ffce';
-  const message = sleepy ? 'zzz' : quiet ? 'idle' : today+' today';
+  const message = today + ' today';
   const chip = Math.max(156, 47 + message.length * 19);
   const eyes = hearts ? '<use href="#heart" x="1286" y="247"/><use href="#heart" x="1317" y="247"/>'
     : sleepy ? '<path d="M1276 251h18v5h-18zm32 0h18v5h-18Z"/>'

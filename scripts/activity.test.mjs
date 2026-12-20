@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {activity, summarize} from './activity.mjs';
 import {scene} from './scene.mjs';
+import {render} from './header.mjs';
 
 const end = '2026-01-02';
 function days(counts) {
@@ -60,5 +61,32 @@ test('long streaks, multiple PR pages, private and own repos', async t => {
     }};
     return Response.json({data:{user}});
   });
-  assert.deepEqual(await activity(Date.parse(end)),{today:1,weekly:7,streak:400,mood:'excited',merges:3,repos:2});
+  const result = await activity(Date.parse(end));
+  assert.deepEqual(result,{today:1,weekly:7,streak:400,mood:'excited',merges:3,repos:2});
+  checkLabels(result);
+});
+
+// Look at the actual on-screen text, not metadata, CSS or coordinates.
+function checkLabels(stats) {
+  const {today, weekly, streak, merges, repos} = stats;
+  for (const mobile of [false, true]) {
+    const svg = render(stats, mobile);
+    const labels = [...svg.matchAll(/<text\b[^>]*>(.*?)<\/text>/gs)]
+      .map(match => match[1].replace(/<[^>]+>/g, ''));
+    for (const label of [
+      `${today} today`,
+      `${weekly} ${weekly === 1 ? 'contribution' : 'contributions'} in 7 days`,
+      `${streak}-day streak`,
+      `${merges} merged PRs in ${repos} repos`,
+    ]) assert.ok(labels.includes(label), `Missing ${label} in ${mobile ? 'mobile' : 'desktop'} header`);
+  }
+}
+
+test('both headers reflect new activity, including zero contributions today', () => {
+  for (const [counts,merges,repos] of [
+    [[0,0,0,0,0,0,0],12,3],
+    [[1,0,0,0,0,0,0],13,4],
+    [[23,2,5,7,0,6,9],101,34],
+    [[0,23,2,5,7,0,6],103,35],
+  ]) checkLabels({...summarize(days(counts),end), merges, repos});
 });

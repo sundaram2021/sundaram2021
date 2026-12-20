@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="484" height="148" viewBox="0 0 484 148" role="img">
+<title>System Design Architect — Turn requirements into an editable architecture diagram.</title>
+<defs><radialGradient id="sky" cx="10%" cy="52%" r="70%"><stop stop-color="#2e225d"/><stop offset="1" stop-color="#0c102a"/></radialGradient></defs>
+<rect x="1" y="1" width="482" height="146" rx="17" fill="url(#sky)" stroke="#303655" stroke-width="2"/>
+<g transform="translate(15 18) scale(2.2)"><g shape-rendering="crispEdges">
+<path fill="#574296" d="M4 6h38v34H4Z"/>
+<path fill="#362c6c" d="M6 9h33v27H6z"/>
+<path fill="#ab96ee" d="M3 5h39v3H3zm-1 3h3v28H2zm1 27h39v3H3zm37-27h3v28h-3z"/>
+<path fill="#e4d3ff" d="M2 3h6v6H2zm36 0h6v6h-6zM2 34h6v6H2zm36 0h6v6h-6z"/>
+<path fill="#a490f7" d="M22 16h2v6h-2zM12 21h22v2H12zm0 2h2v4h-2zm20 0h2v4h-2z"/>
+<path fill="#7df4d5" d="M18 11h10v6H18zM9 26h9v5H9zm19 0h9v5h-9z"/>
+<path fill="#efe8ff" d="M18 11h10v2H18zM9 26h9v1H9zm19 0h9v1h-9z"/>
+</g></g>
+<path fill="#c3a3ff" d="M19 75h4v-4h2v4h4v2h-4v4h-2v-4h-4zM103 16h4v4h-4z"/>
+<path transform="translate(446 20)" d="M0 0h17v17h-3V6L1 19l-3-3L11 3H0Z" fill="#c3a3ff"/>
+<g font-family="ui-sans-serif, system-ui, Arial, sans-serif">
+<text x="132" y="50" font-size="23" font-weight="700" fill="#fff4db">System Design Architect</text>
+<text x="132" y="85" fill="#c6d3eb" font-size="21">Turn requirements into an<tspan x="132" dy="28">editable architecture diagram.</tspan></text>
+</g>
+</svg>

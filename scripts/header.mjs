@@ -1,5 +1,6 @@
 // Run with Node 22+ from anywhere. Set GH_TOKEN to read public GitHub activity.
 import { readFileSync, writeFileSync } from 'node:fs';
+import { pathToFileURL } from 'node:url';
 
 import { activity } from './activity.mjs';
 import { definitions, timing, styles, scene } from './scene.mjs';
@@ -21,7 +22,7 @@ const name = `
   </g>`;
 
 const sparkle = '<path id="star" d="M-1-5H1V-1H5V1H1V5H-1V1H-5V-1H-1Z"/>';
-function render(stats, mobile) {
+export function render(stats, mobile) {
   const { merges, repos, weekly, streak, today, mood } = stats;
   const [width, height] = mobile ? [544, 717] : [1086, 362];
   const description = `${merges} public pull requests merged across ${repos} other repositories. ${weekly} contributions in the last 7 days, including ${today} today. Streak: ${streak} days. Robot: ${mood}`;
@@ -95,9 +96,11 @@ function render(stats, mobile) {
 </svg>\n`;
 }
 
-const stats = await activity();
-for (const mobile of [false, true]) {
-  const output = new URL(mobile ? 'night-mobile.svg' : 'night.svg', assets);
-  writeFileSync(output, render(stats, mobile).replace(/ +$/gm, ""));
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const stats = await activity();
+  for (const mobile of [false, true]) {
+    const output = new URL(mobile ? 'night-mobile.svg' : 'night.svg', assets);
+    writeFileSync(output, render(stats, mobile).replace(/ +$/gm, ""));
+  }
+  console.log(stats);
 }
-console.log(stats);

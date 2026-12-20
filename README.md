@@ -9,45 +9,50 @@
   </a>
 </p>
 
-I build tools in Go and Rust, work on coding agents, and make games that teach programming.
+I write dev tools in JavaScript, TypeScript, Go and Rust. I’m obsessed with building browser games.
 
 [Portfolio](https://www.skspace.xyz/) · [LinkedIn](https://www.linkedin.com/in/sundaramjha) · [Email](mailto:jhasundarm@gmail.com)
 
 ### Pinned projects
 
 <p align="center">
-  <a href="https://jsquest.xyz/"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/jsquest-small.svg"><img src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/jsquest.svg" width="49%" alt="JSQuest — Learn JavaScript through puzzles."></picture></a>
-  <a href="https://github.com/sundaram2021/Codyssey"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/codyssey-small.svg"><img src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/codyssey.svg" width="49%" alt="Codyssey — Turn a question about a repository into a narrated video."></picture></a>
+  <a href="https://github.com/sundaram2021/system-design-architect"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/architect-small.svg"><img src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/architect.svg" width="98%" alt="System Design Architect — Turn requirements into an editable architecture diagram."></picture></a>
   <br>
+  <a href="https://jsquest.xyz/"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/jsquest-small.svg"><img src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/jsquest.svg" width="49%" alt="JSQuest — Learn JavaScript through puzzles."></picture></a>
   <a href="https://github.com/sundaram2021/zee"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/zee-small.svg"><img src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/zee.svg" width="49%" alt="Zee — Switch coding agents in one Rust IDE."></picture></a>
-  <a href="https://github.com/sundaram2021/distributed-cache#watch-a-leader-fail"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/cache-small.svg"><img src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/cache.svg" width="49%" alt="Distributed Cache — Stop a node and watch Raft elect a new leader."></picture></a>
+  <br>
+  <a href="https://github.com/sundaram2021/claude-code-observability-system"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/plugin-small.svg"><img src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/plugin.svg" width="49%" alt="Claude Code Plugin — Trace tool calls and token costs locally."></picture></a>
+  <a href="https://github.com/sundaram2021/ai-interviewer"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/interviewer-small.svg"><img src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/interviewer.svg" width="49%" alt="AI Interviewer — Practice a voice interview about your GitHub work."></picture></a>
+</p>
+
+### Games
+
+<p>
+  <a href="https://midnight-sleigh-sk25.glitteringrobin16.chatgpt.site/"><img align="middle" width="26" height="26" alt="" src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/game-sleigh.svg">  <strong>Midnight Sleigh</strong></a> — Race friends across the world in Santa’s sleigh.<br>
+  <a href="https://bear-rush.vercel.app/"><img align="middle" width="26" height="26" alt="" src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/game-bear.svg">  <strong>Bear Rush</strong></a> — Hunt, fish and outrun a storm as a grizzly.<br>
+  <a href="https://literate-winner-two.vercel.app/"><img align="middle" width="26" height="26" alt="" src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/game-blackout.svg">  <strong>Operation Blackout</strong></a> — A first-person shooter with every mesh, texture and sound generated in code.<br>
+  <a href="https://spaceinvader-vibe-jam.vercel.app/"><img align="middle" width="26" height="26" alt="" src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/game-starfall.svg">  <strong>Starfall Armada</strong></a> — Pick a pilot, dodge asteroids and fight off alien waves.<br>
+  <a href="https://minecraft-sooty-phi.vercel.app/"><img align="middle" width="26" height="26" alt="" src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/game-blocks.svg">  <strong>Minecraft 3D</strong></a> — Build and explore a voxel world with an AI co-pilot.<br>
+  <a href="https://chess-gpt-two.vercel.app/"><img align="middle" width="26" height="26" alt="" src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/game-bot.svg">  <strong>ChessGPT</strong></a> — Play a match against a model from your ChatGPT account.<br>
+  <a href="https://chess2-0.vercel.app/"><img align="middle" width="26" height="26" alt="" src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/game-knight.svg">  <strong>Chess 2.0</strong></a> — Play the engine or let two computer opponents face off.<br>
+  <a href="https://jsquest.xyz/"><img align="middle" width="26" height="26" alt="" src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/game-quest.svg">  <strong>JSQuest</strong></a> — Solve JavaScript puzzles to unlock the next world.
 </p>
 
 <details>
-<summary>More projects, demos and research</summary>
+<summary>Earlier games and experiments · source code</summary>
 
-**Go tools** · [Trace Claude Code sessions](https://github.com/sundaram2021/claude-code-observability-system) · [Review schema changes with Fusion](https://github.com/sundaram2021/fusion) · [Host a Git server](https://github.com/sundaram2021/gitserver) · [Build images with Dockit](https://github.com/sundaram2021/dockit)
-
-**Demos** · [Why Kubernetes shows 13 pods instead of 12](https://codyssey-beige.vercel.app/examples?film=Rollout) · [Watch VisualGemma explain probability](https://github.com/sundaram2021/VisualGemma) · [Explore a system design](https://github.com/sundaram2021/system-design-architect)
-
-**Developer tools** · [Citation CI](https://github.com/sundaram2021/citation-ci) · [n8n for GitHub](https://github.com/sundaram2021/n8nforgithub) · [Blog generator](https://github.com/sundaram2021/github-blog-generator) · [Exa CLI](https://github.com/sundaram2021/exa-cli) · [WebSockets in Go](https://github.com/sundaram2021/websocket-from-scratch-in-go)
-
-**AI infrastructure** · [Inference server](https://github.com/sundaram2021/inference-serving-system) · [Context compaction](https://github.com/sundaram2021/ai-context-compaction) · [Voice memory](https://github.com/sundaram2021/voice-ai-memory-system) · [Tracing](https://github.com/sundaram2021/agnost-integration) · [pg2hydra](https://github.com/sundaram2021/pg2hydra)
-
-**Agent workflows** · [Orbit](https://github.com/sundaram2021/orbit) · [Solar](https://github.com/sundaram2021/solar) · [Open Agent Builder](https://github.com/sundaram2021/open-agent-builder) · [AI Interviewer](https://github.com/sundaram2021/ai-interviewer)
-
-**Agent tools** · [Browser agent](https://github.com/sundaram2021/autonomous-browser-agent) · [Sandbox agent](https://github.com/sundaram2021/sandbox-agent) · [MCP servers](https://github.com/sundaram2021/mcp-servers) · [Agent skills](https://github.com/sundaram2021/my-skills)
-
-**Research tools** · [PaperLint](https://github.com/sundaram2021/paperlint) · [Jaanch](https://github.com/sundaram2021/jaanch) · [Deep Research Agent](https://github.com/sundaram2021/deep-research-agent) · [PDF Q&A](https://github.com/sundaram2021/rag-system)
-
-**Games** · [Operation Blackout](https://github.com/sundaram2021/literate-winner) · [Bear Rush](https://github.com/sundaram2021/bear-rush) · [Starfall Armada](https://github.com/sundaram2021/spaceinvader-vibe-jam) · [Voxel sandbox](https://github.com/sundaram2021/minecraft) · [Chess-GPT](https://github.com/sundaram2021/chess-gpt)
-
-I also co-authored an [IEEE paper on using fuzzy logic to reduce traffic congestion at intersections](https://ieeexplore.ieee.org/document/10486077).
+- **Browser** · [Snake](https://github.com/sundaram2021/practice/tree/main/snake-game) · [Color Guess](https://github.com/sundaram2021/color-guess) · [Canvas Shooter](https://github.com/sundaram2021/shoot-game-basic) · [Dice](https://github.com/sundaram2021/dice)
+- **Desktop and terminal** · [Pong](https://github.com/sundaram2021/Pong) · [Timed Quiz](https://github.com/sundaram2021/go-projects/tree/main/quiz-cli)
+- **Game API** · [Fruit Slot](https://github.com/sundaram2021/fruit-slot-api)
 
 </details>
 
-### Open source
+### Projects
 
-I built [Terraform](https://github.com/clouddrove/smurf/pull/2), [Helm](https://github.com/clouddrove/smurf/pull/3) and [Docker](https://github.com/clouddrove/smurf/pull/17) support for **[Smurf](https://github.com/clouddrove/smurf)** at CloudDrove.
-
-I’ve also worked on [faster project imports in Agent Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator/pull/5127), [RDS diagnostics in OpenSRE](https://github.com/Tracer-Cloud/opensre/pull/1268) and [cross-platform Go tests in Phase CLI](https://github.com/phasehq/cli/pull/308).
+- **[Codyssey](https://github.com/sundaram2021/Codyssey)** — Turns questions about a codebase into narrated videos linked to the exact source lines.
+- **[Distributed Cache](https://github.com/sundaram2021/distributed-cache)** — A Go cache with Redis-compatible commands, Raft replication and automatic failover.
+- **[Fusion](https://github.com/sundaram2021/fusion)** — A Go CLI that previews, applies and verifies database schema changes from YAML.
+- **[n8n for GitHub](https://github.com/sundaram2021/n8nforgithub)** — A visual editor for routing issues and pull requests through filters and actions.
+- **[GitServer](https://github.com/sundaram2021/gitserver)** — Hosts Git repositories over HTTPS and implements local commits, merges and rebases in Go.
+- **[Citation CI](https://github.com/sundaram2021/citation-ci)** — Checks a preview deployment for broken documentation links, redirects and anchors.
+- **[Inference Server](https://github.com/sundaram2021/inference-serving-system)** — Batches model requests and reuses responses for semantically similar inputs.
