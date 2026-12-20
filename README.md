@@ -12,10 +12,10 @@
 I write dev tools in JavaScript, TypeScript, Go and Rust. I’m obsessed with building browser games.
 
 <p>
-  <a href="https://www.skspace.xyz/"><img src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/contact/portfolio.webp" alt="" width="24" height="24" align="middle"><sub>&#8239;Portfolio</sub></a>&nbsp;
-  <a href="https://www.linkedin.com/in/sundaramjha"><img src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/contact/linkedin.webp" alt="" width="24" height="24" align="middle"><sub>&#8239;LinkedIn</sub></a>&nbsp;
-  <a href="mailto:jhasundarm@gmail.com"><img src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/contact/email.webp" alt="" width="24" height="24" align="middle"><sub>&#8239;Email</sub></a>&nbsp;
-  <a href="https://x.com/skjtwts"><img src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/contact/x.webp" alt="" width="24" height="24" align="middle"><sub>&#8239;X</sub></a>
+  <a href="https://www.skspace.xyz/"><img src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/contact/portfolio.webp" alt="" width="24" height="24" align="middle"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/sundaramjha"><img src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/contact/linkedin.webp" alt="" width="24" height="24" align="middle"></a>&nbsp;
+  <a href="mailto:jhasundarm@gmail.com"><img src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/contact/email.webp" alt="" width="24" height="24" align="middle"></a>&nbsp;
+  <a href="https://x.com/skjtwts"><img src="https://raw.githubusercontent.com/sundaram2021/sundaram2021/main/assets/contact/x.webp" alt="" width="24" height="24" align="middle"></a>
 </p>
 
 ### Pinned projects
