@@ -1,6 +1,6 @@
 <svg id="still" xmlns="http://www.w3.org/2000/svg" width="544" height="717" viewBox="0 0 544 717" role="img" aria-labelledby="title desc">
   <title id="title">Hi, I'm Sundaram. Software engineer.</title>
-  <desc id="desc">A night of coding in Delhi. 78 public pull requests merged across 21 other repositories. 185 contributions in the last 7 days, including 0 today. Streak: 20 days. Robot: resting.</desc>
+  <desc id="desc">A night of coding in Delhi. 78 public pull requests merged across 21 other repositories. 202 contributions in the last 7 days, including 17 today. Streak: 21 days. Robot: hearts.</desc>
   <defs>
     <clipPath id="frame"><rect width="544" height="717" rx="18"/></clipPath>
     <linearGradient id="fade" x2="0" y2="1">
@@ -210,18 +210,18 @@
     <path fill="#161739" d="M1217 260h123v26h-14v3h-100v-4h-9Z"/>
     <path fill="#6b443d" d="M1267 259h46v30h-46Z"/>
     <path fill="#bb7148" d="M1269 272h41v5h-41zm0 10h41v4h-41Z"/>
-    <g class="breathe">
+    <g class="bounce">
       <g clip-path="url(#helmet)"><use href="#room"/></g>
       <rect x="1268" y="225" width="65" height="48" rx="11" fill="#081928"/>
-      <g class="look" fill="#77ffce"><rect x="1280" y="237" width="12" height="24" rx="4"/><rect x="1311" y="237" width="12" height="24" rx="4"/></g>
-
+      <g class="look" fill="#ff8899"><use href="#heart" x="1286" y="247"/><use href="#heart" x="1317" y="247"/></g>
+      <path fill="#aaffda" d="M1295 260h4v3h6v-3h4v5h-4v2h-6v-2h-4Z"/>
     </g>
-    <circle cx="1252" cy="182" r="9" fill="#77ffce" class="twinkle"/>
+    <circle cx="1252" cy="182" r="9" fill="#ff8899" class="twinkle"/>
     <g class="bubble" transform="translate(1362 153)">
-      <path fill="#0b122a" stroke="#ffedc6" stroke-width="4" d="M9 0H171v7h9v42h-9v7H27L5 77V56H0V8h9Z"/>
-      <text x="90" y="39" text-anchor="middle" font-size="31" font-weight="bold" fill="#77ffce">0 today</text>
+      <path fill="#0b122a" stroke="#ffedc6" stroke-width="4" d="M9 0H190v7h9v42h-9v7H27L5 77V56H0V8h9Z"/>
+      <text x="99.5" y="39" text-anchor="middle" font-size="31" font-weight="bold" fill="#ff8899">17 today</text>
     </g>
-
+    <g class="cheer" opacity="0" fill="#ff8899"><use href="#heart" transform="translate(1221 191) scale(1.4)"/><use href="#star" transform="translate(1190 207) scale(1.7)"/></g>
   </g></g>
       <use href="#star" x="723" y="43" fill="#fffbd2" class="twinkle"/>
       <use href="#star" x="976" y="18" fill="#ffeba2" class="twinkle late"/>
@@ -239,12 +239,12 @@
         <g transform="translate(0 178)">
           <path fill="#6ff1c0" d="M0 6h4V2h3v4h10V2h3v4h4v19H0ZM3 12v10h18V12Z" fill-rule="evenodd"/>
           <path fill="#6ff1c0" d="M6 15h4v4H6zm8 0h4v4h-4Z"/>
-          <text x="39" y="22"><tspan fill="#7bf8ca" font-weight="bold">185</tspan> contributions in 7 days</text>
+          <text x="39" y="22"><tspan fill="#7bf8ca" font-weight="bold">202</tspan> contributions in 7 days</text>
         </g>
         <g transform="translate(0 222)">
           <path fill="#ff845b" d="M9 0h5v4h4v7h3V8h2v12h-3v4h-4v2H7v-2H3v-4H1v-8h4V8h4Z"/>
           <path fill="#ffe29a" d="M10 12h3v4h3v4h2v4h-3v2H9v-2H6v-5h4Z"/>
-          <text x="39" y="22"><tspan fill="#ffbf7d" font-weight="bold">20-day</tspan> streak</text>
+          <text x="39" y="22"><tspan fill="#ffbf7d" font-weight="bold">21-day</tspan> streak</text>
         </g>
         <g transform="translate(0 268)">
           <g fill="none" stroke="#b6a0ff" stroke-width="2.8">
