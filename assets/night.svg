@@ -1,6 +1,6 @@
 <svg id="still" xmlns="http://www.w3.org/2000/svg" width="1086" height="362" viewBox="0 0 1086 362" role="img" aria-labelledby="title desc">
   <title id="title">Hi, I'm Sundaram. Software engineer.</title>
-  <desc id="desc">A night of coding in Delhi. 80 public pull requests merged across 23 other repositories. 172 contributions in the last 7 days, including 0 today. Streak: 29 days. Robot: resting.</desc>
+  <desc id="desc">A night of coding in Delhi. 80 public pull requests merged across 23 other repositories. 134 contributions in the last 7 days, including 0 today. Streak: 0 days. Robot: resting.</desc>
   <defs>
     <clipPath id="frame"><rect width="1086" height="362" rx="18"/></clipPath>
     <linearGradient id="fade" x2="0" y2="1">
@@ -239,12 +239,12 @@
         <g transform="translate(0 178)">
           <path fill="#6ff1c0" d="M0 6h4V2h3v4h10V2h3v4h4v19H0ZM3 12v10h18V12Z" fill-rule="evenodd"/>
           <path fill="#6ff1c0" d="M6 15h4v4H6zm8 0h4v4h-4Z"/>
-          <text x="39" y="22"><tspan fill="#7bf8ca" font-weight="bold">172</tspan> contributions in 7 days</text>
+          <text x="39" y="22"><tspan fill="#7bf8ca" font-weight="bold">134</tspan> contributions in 7 days</text>
         </g>
         <g transform="translate(0 222)">
           <path fill="#ff845b" d="M9 0h5v4h4v7h3V8h2v12h-3v4h-4v2H7v-2H3v-4H1v-8h4V8h4Z"/>
           <path fill="#ffe29a" d="M10 12h3v4h3v4h2v4h-3v2H9v-2H6v-5h4Z"/>
-          <text x="39" y="22"><tspan fill="#ffbf7d" font-weight="bold">29-day</tspan> streak</text>
+          <text x="39" y="22"><tspan fill="#ffbf7d" font-weight="bold">0-day</tspan> streak</text>
         </g>
         <g transform="translate(0 268)">
           <g fill="none" stroke="#b6a0ff" stroke-width="2.8">
